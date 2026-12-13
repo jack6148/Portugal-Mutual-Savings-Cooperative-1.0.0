@@ -1,0 +1,1429 @@
+#btnBangla,
+#btnEnglish {
+    display: none !important;
+}
+
+#btnBangla.active-language,
+#btnEnglish.active-language {
+    display: inline-block !important;
+}
+
+/* Education Umbrella Pricing Packages */
+
+.package-card {
+    position: relative;
+    background: #ffffff;
+    border: 1px solid #e8edf3;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(18, 38, 63, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.package-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(18, 38, 63, 0.13);
+}
+
+.package-header {
+    padding: 35px 22px 28px;
+    text-align: center;
+    background: #f5f8fc;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.package-header h3 {
+    margin: 15px 0 8px;
+    font-weight: 700;
+    color: #172b4d;
+}
+
+.package-header p {
+    min-height: 45px;
+    margin-bottom: 20px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.package-icon {
+    display: flex;
+    width: 65px;
+    height: 65px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    border-radius: 18px;
+    background: #e8f1ff;
+    color: #06bbcc;
+    font-size: 28px;
+}
+
+.package-price {
+    color: #172b4d;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-top: 15px;
+}
+
+.package-price .currency {
+    font-size: 22px;
+    margin-right: 3px;
+}
+
+.package-header small {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.package-body {
+    padding: 28px 24px;
+}
+
+.feature-title {
+    color: #172b4d;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.package-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 28px;
+}
+
+.package-features li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 16px;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.package-features li i {
+    color: #06bbcc;
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+.package-btn {
+    display: block;
+    width: 100%;
+    padding: 14px 12px;
+    text-align: center;
+    border-radius: 10px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.package-btn-outline {
+    color: #06a9b8;
+    border: 2px solid #06bbcc;
+    background: #ffffff;
+}
+
+.package-btn-outline:hover {
+    color: #ffffff;
+    background: #06bbcc;
+}
+
+.package-btn-gold {
+    color: #ffffff;
+    background: #c18a25;
+    border: 2px solid #c18a25;
+}
+
+.package-btn-gold:hover {
+    color: #ffffff;
+    background: #a97418;
+    border-color: #a97418;
+}
+
+.package-btn-platinum {
+    color: #ffffff;
+    background: #172b4d;
+    border: 2px solid #172b4d;
+}
+
+.package-btn-platinum:hover {
+    color: #ffffff;
+    background: #243f69;
+    border-color: #243f69;
+}
+
+/* Gold package styling */
+.package-gold {
+    border-top: 4px solid #c18a25;
+}
+
+.package-gold .package-icon {
+    color: #b78323;
+    background: #fff2d8;
+}
+
+/* Platinum package styling */
+.package-platinum {
+    border: 2px solid #06bbcc;
+}
+
+.package-platinum .package-header {
+    background: #eefbfc;
+}
+
+.package-platinum .package-icon {
+    color: #ffffff;
+    background: #172b4d;
+}
+
+.package-platinum .package-features li i {
+    color: #06a9b8;
+}
+
+.package-ribbon {
+    position: absolute;
+    top: 15px;
+    right: -38px;
+    z-index: 2;
+    width: 145px;
+    padding: 7px 0;
+    text-align: center;
+    color: #ffffff;
+    background: #06a9b8;
+    font-size: 11px;
+    font-weight: 700;
+    transform: rotate(45deg);
+}
+
+/* Terms and conditions note */
+.package-note {
+    padding: 18px 22px;
+    border-left: 4px solid #06bbcc;
+    border-radius: 8px;
+    background: #f5f8fc;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Responsive layout */
+@media (max-width: 991px) {
+    .package-card {
+        height: auto !important;
+    }
+}
+
+@media (max-width: 575px) {
+    .package-header {
+        padding: 28px 18px 22px;
+    }
+
+    .package-body {
+        padding: 24px 20px;
+    }
+
+    .package-price {
+        font-size: 28px;
+    }
+}
+
+/* Package Contact Text */
+.package-contact-text {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 0;
+    color: #06a9b8;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* WhatsApp Icon */
+.package-btn .fa-whatsapp {
+    font-size: 18px;
+}
+
+/* Keep package buttons consistent */
+.package-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* partner */
+
+
+/* ==========================================
+   PMIS BANGLADESH PARTNERSHIP SECTION
+========================================== */
+
+.pmis-partnership-section {
+    width: 100%;
+    padding: 85px 0 75px;
+    background: #f4f9fb;
+    overflow: hidden;
+}
+
+.pmis-section-heading {
+    max-width: 950px;
+    margin: 0 auto 45px;
+}
+
+.pmis-eyebrow {
+    display: inline-block;
+    color: #06a9b8;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+}
+
+.pmis-section-heading h2 {
+    color: #181d38;
+    font-size: clamp(28px, 3.2vw, 42px);
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.pmis-section-heading p {
+    color: #667085;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+/* Main Panel */
+
+.pmis-main-panel {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #e5edf1;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(24, 29, 56, 0.06);
+}
+
+/* Left Content */
+
+.pmis-overview {
+    padding: 55px 55px 45px;
+}
+
+.pmis-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 17px;
+    margin-bottom: 24px;
+    background: #e7f7f8;
+    border-radius: 30px;
+    color: #078b98;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.pmis-overview h3 {
+    color: #181d38;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.pmis-intro {
+    color: #667085;
+    font-size: 16px;
+    line-height: 1.95;
+    margin-bottom: 32px;
+}
+
+/* Highlight Items */
+
+.pmis-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.pmis-highlight {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.pmis-highlight-icon {
+    display: flex;
+    flex: 0 0 52px;
+    width: 52px;
+    height: 52px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #e8f7f8;
+    color: #06a9b8;
+    font-size: 21px;
+}
+
+.pmis-highlight h5 {
+    color: #181d38;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 2px 0 7px;
+}
+
+.pmis-highlight p {
+    color: #667085;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.pmis-note {
+    margin-top: 30px;
+    padding: 15px 18px;
+    border-left: 4px solid #06a9b8;
+    background: #f5fafb;
+    color: #667085;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Right Partner Panel */
+
+.pmis-partner-panel {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: #ffffff;
+    border-left: 1px solid #e8eef2;
+}
+
+.pmis-partner-top {
+    padding: 55px 38px 35px;
+    text-align: center;
+    background: linear-gradient(145deg, #e8f8f9 0%, #f7fbfc 100%);
+}
+
+.pmis-partner-icon {
+    display: flex;
+    width: 88px;
+    height: 88px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 22px;
+    border-radius: 22px;
+    background: #06a9b8;
+    color: #ffffff;
+    font-size: 36px;
+    box-shadow: 0 8px 20px rgba(6, 169, 184, 0.20);
+}
+
+.pmis-partner-tag {
+    display: inline-block;
+    color: #078b98;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 17px;
+}
+
+.pmis-partner-top h3 {
+    color: #181d38;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.55;
+    margin-bottom: 12px;
+}
+
+.pmis-partner-description {
+    color: #667085;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* Address Box */
+
+.pmis-address-box {
+    padding: 35px 38px;
+    flex-grow: 1;
+}
+
+.pmis-address-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 15px;
+}
+
+.pmis-address-heading i {
+    color: #06a9b8;
+    font-size: 23px;
+}
+
+.pmis-address-heading h5 {
+    color: #181d38;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.pmis-address-box > p {
+    padding-left: 36px;
+    color: #667085;
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.pmis-map-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    width: 100%;
+    padding: 15px 18px;
+    border-radius: 8px;
+    background: #06a9b8;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.pmis-map-button:hover {
+    background: #078b98;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.pmis-partner-footer {
+    padding: 19px 25px;
+    background: #181d38;
+    color: #ffffff;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Closing Message */
+
+.pmis-bottom-message {
+    max-width: 900px;
+    margin: 45px auto 0;
+}
+
+.pmis-bottom-message h4 {
+    color: #181d38;
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.pmis-bottom-message p {
+    color: #667085;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 991px) {
+    .pmis-partnership-section {
+        padding: 65px 0;
+    }
+
+    .pmis-overview {
+        padding: 40px 32px;
+    }
+
+    .pmis-partner-panel {
+        border-left: 0;
+        border-top: 1px solid #e8eef2;
+    }
+
+    .pmis-partner-top {
+        padding: 40px 30px 30px;
+    }
+
+    .pmis-address-box {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 576px) {
+    .pmis-partnership-section {
+        padding: 50px 0;
+    }
+
+    .pmis-section-heading {
+        margin-bottom: 30px;
+    }
+
+    .pmis-section-heading h2 {
+        font-size: 27px;
+    }
+
+    .pmis-section-heading p {
+        font-size: 14px;
+    }
+
+    .pmis-overview {
+        padding: 30px 22px;
+    }
+
+    .pmis-overview h3 {
+        font-size: 24px;
+    }
+
+    .pmis-intro {
+        font-size: 14px;
+    }
+
+    .pmis-highlight {
+        gap: 13px;
+    }
+
+    .pmis-highlight-icon {
+        flex-basis: 44px;
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+    }
+
+    .pmis-highlight h5 {
+        font-size: 15px;
+    }
+
+    .pmis-highlight p {
+        font-size: 13px;
+    }
+
+    .pmis-partner-top {
+        padding: 35px 22px 28px;
+    }
+
+    .pmis-partner-top h3 {
+        font-size: 21px;
+    }
+
+    .pmis-address-box {
+        padding: 27px 22px;
+    }
+
+    .pmis-map-button {
+        font-size: 12px;
+        padding: 14px 10px;
+    }
+
+    .pmis-bottom-message h4 {
+        font-size: 20px;
+    }
+}
+
+/* New */
+.switch {
+    gap: 2px;
+    background: var(--pale);
+    padding: 4px;
+    border-radius: 10px;
+}
+nav, #nav6, .switch, .actions, footer .wrap {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+
+/* Language Switcher */
+.switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #eff6ff;
+    padding: 4px;
+    border: 1px solid #dbeafe;
+    border-radius: 10px;
+    margin-left: 20px;
+    flex-shrink: 0;
+}
+
+.switch button {
+    background: transparent;
+    color: #2f80ed;
+    border: none;
+    border-radius: 7px;
+    padding: 7px 14px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Active Language */
+.switch button[aria-pressed="true"] {
+    background: #2f80ed;
+    color: #ffffff;
+    box-shadow: 0 2px 6px rgba(47, 128, 237, 0.25);
+}
+
+/* Hover Effect */
+.switch button[aria-pressed="false"]:hover {
+    background: #dbeafe;
+    color: #1d64c7;
+}
+
+/* Keyboard Accessibility */
+.switch button:focus-visible {
+    outline: 2px solid #2f80ed;
+    outline-offset: 3px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 767px) {
+    .switch {
+        margin-left: 10px;
+        padding: 3px;
+        gap: 2px;
+    }
+
+    .switch button {
+        padding: 5px 10px;
+        font-size: 14px;
+    }
+}
+
+/* =========================================
+   EACS Our Activities
+========================================= */
+
+.eacs-activities {
+    padding: 100px 0;
+    background: #f5f9ff;
+    scroll-margin-top: 85px;
+}
+
+.eacs-activities .section-title {
+    padding-right: 35px;
+}
+
+.eacs-activities .activity-label {
+    display: inline-block;
+    color: #2f80ed;
+    background: #e5f0ff;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+.eacs-activities .activity-label .bn {
+    letter-spacing: normal;
+    font-size: 15px;
+}
+
+.eacs-activities .section-title h3 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #323450;
+}
+
+.eacs-activities .section-title p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #5b627d;
+}
+
+/* Accordion Container */
+
+.activities-accordion {
+    padding-left: 20px;
+}
+
+/* Accordion Card */
+
+.activities-accordion .accordion-item {
+    background: #ffffff;
+    border: 1px solid #e4edfa;
+    border-radius: 14px !important;
+    margin-bottom: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(47, 128, 237, 0.05);
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.activities-accordion .accordion-item:last-child {
+    margin-bottom: 0;
+}
+
+.activities-accordion .accordion-item:hover {
+    border-color: #b7d5ff;
+    box-shadow: 0 8px 25px rgba(47, 128, 237, 0.12);
+}
+
+/* Accordion Header */
+
+.activities-accordion .accordion-header {
+    margin: 0;
+}
+
+.activities-accordion .accordion-button {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 18px 22px;
+    background: #ffffff;
+    color: #323450;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: left;
+    border: none;
+    border-radius: 0 !important;
+    box-shadow: none;
+    transition: color 0.3s ease;
+}
+
+.activities-accordion .accordion-button:hover {
+    color: #2f80ed;
+}
+
+.activities-accordion .accordion-button:focus {
+    box-shadow: none;
+}
+
+.activities-accordion .accordion-button:focus-visible {
+    outline: 2px solid #2f80ed;
+    outline-offset: -3px;
+}
+
+/* Active Accordion */
+
+.activities-accordion .accordion-button:not(.collapsed) {
+    background: #ffffff;
+    color: #2f80ed;
+    box-shadow: none;
+}
+
+/* Activity Icons */
+
+.activities-accordion .activity-icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #ebf4ff;
+    color: #2f80ed;
+    border-radius: 12px;
+    font-size: 25px;
+    margin-right: 16px;
+    transition: background 0.3s ease,
+                color 0.3s ease;
+}
+
+.activities-accordion
+.accordion-button:not(.collapsed)
+.activity-icon {
+    background: #2f80ed;
+    color: #ffffff;
+}
+
+/* Plus and Minus Button */
+
+.activities-accordion .accordion-button::after {
+    content: "+";
+    background-image: none !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    margin-left: auto;
+    font-size: 25px;
+    font-weight: 400;
+    color: #2f80ed;
+    transform: none !important;
+}
+
+.activities-accordion
+.accordion-button:not(.collapsed)::after {
+    content: "−";
+    background-image: none !important;
+}
+
+/* Accordion Description */
+
+.activities-accordion .accordion-collapse {
+    border: none;
+}
+
+.activities-accordion .accordion-body {
+    padding: 0 35px 24px 88px;
+}
+
+.activities-accordion .accordion-body p {
+    font-size: 16px;
+    line-height: 1.75;
+    color: #5b627d;
+    margin: 0;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 991px) {
+
+    .eacs-activities {
+        padding: 70px 0;
+    }
+
+    .eacs-activities .section-title {
+        padding-right: 0;
+        text-align: center;
+        margin-bottom: 45px;
+    }
+
+    .activities-accordion {
+        padding-left: 0;
+    }
+
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 575px) {
+
+    .eacs-activities {
+        padding: 55px 0;
+    }
+
+    .eacs-activities .section-title h3 {
+        font-size: 30px;
+    }
+
+    .eacs-activities .section-title p {
+        font-size: 16px;
+    }
+
+    .activities-accordion .accordion-button {
+        padding: 15px;
+        font-size: 15px;
+    }
+
+    .activities-accordion .activity-icon {
+        width: 42px;
+        height: 42px;
+        min-width: 42px;
+        font-size: 21px;
+        margin-right: 12px;
+    }
+
+    .activities-accordion .accordion-body {
+        padding: 0 20px 20px 69px;
+    }
+
+    .activities-accordion .accordion-body p {
+        font-size: 15px;
+    }
+
+    .activities-accordion .accordion-button::after {
+        width: 22px;
+        min-width: 22px;
+        font-size: 22px;
+    }
+
+}
+
+/* =========================================
+   EACS Membership Section
+========================================= */
+
+#membership {
+    scroll-margin-top: 85px;
+}
+
+/* Section Label */
+
+.membership-label {
+    display: inline-block;
+    background: #ebf4ff;
+    color: #2f80ed;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    padding: 8px 18px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+
+.membership-label .bn {
+    letter-spacing: normal;
+    font-size: 15px;
+}
+
+/* Membership Information */
+
+.membership-info {
+    margin-top: 25px;
+}
+
+.membership-info p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #323450;
+}
+
+.membership-info i {
+    color: #2f80ed;
+    font-size: 21px;
+    flex-shrink: 0;
+}
+
+.membership-info strong {
+    color: #2f80ed;
+    font-weight: 600;
+}
+
+/* Membership Cards */
+
+#membership .single-pricing ul li {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+#membership .single-pricing .button {
+    white-space: normal;
+    text-align: center;
+}
+
+/* Disclaimer */
+
+.membership-note {
+    background: #ebf4ff;
+    padding: 18px 25px;
+    border-radius: 12px;
+    color: #5b627d;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 30px;
+}
+
+.membership-note i {
+    color: #2f80ed;
+    margin-right: 6px;
+    font-size: 17px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 991px) {
+
+    #membership .section-title {
+        text-align: center;
+    }
+
+    .membership-info {
+        display: inline-block;
+        text-align: left;
+    }
+
+    .membership-note {
+        padding: 15px;
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   EACS Contact Section
+========================================= */
+
+#contact.eacs-contact {
+    padding: 100px 0;
+    background: #ffffff;
+    scroll-margin-top: 85px;
+}
+
+/* Section Label */
+
+.eacs-contact .contact-label {
+    display: inline-block;
+    background: #ebf4ff;
+    color: #2f80ed;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    padding: 8px 18px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+
+.eacs-contact .contact-label .bn {
+    letter-spacing: normal;
+    font-size: 15px;
+}
+
+/* Contact Cards */
+
+.eacs-contact-card {
+    background: #ffffff;
+    border: 1px solid #e4edfa;
+    border-radius: 18px;
+    padding: 40px 20px;
+    text-align: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 5px 25px rgba(47, 128, 237, 0.06);
+    transition: all 0.3s ease;
+}
+
+/* Card Hover */
+
+.eacs-contact-card:hover,
+.eacs-contact-card:focus-within {
+    transform: translateY(-7px);
+    border-color: #b7d5ff;
+    box-shadow: 0 15px 35px rgba(47, 128, 237, 0.14);
+}
+
+/* Contact Icons */
+
+.eacs-contact-icon {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ebf4ff;
+    color: #2f80ed;
+    border-radius: 50%;
+    margin-bottom: 25px;
+    font-size: 32px;
+    transition: all 0.3s ease;
+}
+
+.eacs-contact-card:hover .eacs-contact-icon,
+.eacs-contact-card:focus-within .eacs-contact-icon {
+    background: #2f80ed;
+    color: #ffffff;
+}
+
+/* Contact Heading */
+
+.eacs-contact-card h5 {
+    font-size: 21px;
+    font-weight: 600;
+    color: #323450;
+    margin-bottom: 12px;
+}
+
+/* Contact Information */
+
+.eacs-contact-card p {
+    font-size: 16px;
+    color: #5b627d;
+    line-height: 1.7;
+    margin-bottom: 22px;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+}
+
+/* Action Links */
+
+.eacs-contact-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #206bcf;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: auto;
+    transition: all 0.3s ease;
+}
+
+.eacs-contact-link:hover {
+    color: #1555a8;
+}
+
+.eacs-contact-link i {
+    font-size: 16px;
+    transition: transform 0.3s ease;
+}
+
+.eacs-contact-link:hover i {
+    transform: translateX(5px);
+}
+
+/* Google Map */
+
+.eacs-map {
+    margin-top: 20px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #e4edfa;
+    box-shadow: 0 8px 30px rgba(47, 128, 237, 0.08);
+}
+
+.eacs-map iframe {
+    width: 100%;
+    display: block;
+    border: none;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 991px) {
+
+    #contact.eacs-contact {
+        padding: 75px 0;
+    }
+
+    .eacs-contact-card {
+        padding: 35px 20px;
+    }
+
+    .eacs-map iframe {
+        height: 320px;
+    }
+
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 575px) {
+
+    #contact.eacs-contact {
+        padding: 55px 0;
+    }
+
+    .eacs-contact-card {
+        padding: 30px 15px;
+    }
+
+    .eacs-contact-icon {
+        width: 65px;
+        height: 65px;
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .eacs-contact-card h5 {
+        font-size: 19px;
+    }
+
+    .eacs-contact-card p {
+        font-size: 15px;
+    }
+
+    .eacs-map {
+        margin-top: 5px;
+        border-radius: 15px;
+    }
+
+    .eacs-map iframe {
+        height: 280px;
+    }
+
+}
+
+/* EACS Brand Logos */
+
+.eacs-brand-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 110px;
+    padding: 15px;
+}
+
+.eacs-brand-logo img {
+    width: 100%;
+    /* max-width: 190px; */
+    height: 200px;
+    object-fit: contain;
+    transition: all 0.3s ease;
+}
+
+.eacs-brand-logo img:hover {
+    transform: scale(1.08);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+
+    .eacs-brand-logo {
+        height: 90px;
+        padding: 10px;
+    }
+
+    .eacs-brand-logo img {
+        max-width: 150px;
+        height: 65px;
+    }
+}
+
+/* =========================================
+   EACS Footer Section
+========================================= */
+
+/* Footer Description */
+
+.eacs-footer .footer-widget .desc {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+/* Footer Slogan */
+
+.eacs-footer .footer-slogan {
+    color: #2f80ed;
+    font-size: 15px;
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+/* Footer Contact Information */
+
+.eacs-footer .footer-contact-info {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.eacs-footer .footer-contact-info li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.eacs-footer .footer-contact-info li i {
+    color: #2f80ed;
+    font-size: 19px;
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+.eacs-footer .footer-contact-info li a {
+    color: #5b627d;
+    font-size: 15px;
+    line-height: 1.7;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: color 0.3s ease;
+}
+
+.eacs-footer .footer-contact-info li a:hover {
+    color: #2f80ed;
+}
+
+/* Footer Navigation */
+
+.eacs-footer .footer-widget .links li a {
+    transition: color 0.3s ease,
+                padding-left 0.3s ease;
+}
+
+.eacs-footer .footer-widget .links li a:hover {
+    color: #2f80ed;
+    padding-left: 5px;
+}
+
+/* Google Maps Button */
+
+.eacs-footer .footer-map-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #ebf4ff;
+    color: #206bcf;
+    padding: 11px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 8px;
+    transition: all 0.3s ease;
+}
+
+.eacs-footer .footer-map-btn:hover {
+    background: #2f80ed;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(47, 128, 237, 0.2);
+}
+
+/* Copyright */
+
+.eacs-footer .copyright-wrapper {
+    text-align: center;
+}
+
+.eacs-footer .copyright-wrapper p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 5px;
+}
+
+.eacs-footer .copyright-wrapper .footer-credit {
+    font-size: 12px;
+    margin-top: 5px;
+    color: #69738a;
+}
+
+.eacs-footer .footer-credit a {
+    font-size: 12px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+
+    .eacs-footer .footer-widget {
+        margin-bottom: 35px;
+    }
+
+    .eacs-footer .footer-widget .logo img {
+        max-width: 175px !important;
+    }
+
+    .eacs-footer .footer-widget .desc {
+        font-size: 15px;
+    }
+
+    .eacs-footer .footer-contact-info li {
+        margin-bottom: 14px;
+    }
+
+    .eacs-footer .copyright-wrapper p {
+        font-size: 14px;
+    }
+
+    .eacs-footer .copyright-wrapper .footer-credit {
+        font-size: 11px;
+    }
+}
